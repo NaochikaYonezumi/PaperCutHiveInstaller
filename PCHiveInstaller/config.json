@@ -1,0 +1,11 @@
+{
+    "printClient": {
+        "installFolder": "%LOCALAPPDATA%\\Programs\\PaperCut Hive",
+        "userKey": "",
+        "orgId": ""
+    },
+    "edgeNode": {
+        "installFolder": "C:\\Program Files\\PaperCut Hive",
+        "systemKey": ""
+    }
+}
